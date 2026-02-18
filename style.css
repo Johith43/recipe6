@@ -1,0 +1,25 @@
+#search-input {
+    padding: 8px;
+    width: 250px;
+    margin-right: 10px;
+}
+
+#clear-search {
+    padding: 8px;
+}
+
+.favorite-btn {
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.favorite-btn.active {
+    color: red;
+}
+
+#recipe-counter {
+    margin: 15px 0;
+    font-weight: bold;
+}
